@@ -1,8 +1,14 @@
 # Zenith Tabletop 3D · 巅峰棋道
 
-在一间温暖的木质棋室里与 AI 对弈。棋盘、棋罐、机械钟、沙漏、古籍和记谱册都是真正可操作的 3D 道具；桌边铭牌提供鼠标与触屏共用的入口。
+**[入座对弈 · Play in browser](http://39.103.57.85/zenith/)**　·　[Android 离线版](https://github.com/SSC-STUDIO/Zenith-Tabletop-3D/releases/tag/android-v0.1.0)　·　[桌案操作](#桌案操作)　·　[本地运行](#快速开始)
 
-**仓库：[SSC-STUDIO/Zenith-Tabletop-3D](https://github.com/SSC-STUDIO/Zenith-Tabletop-3D)**
+选一只棋罐决定执黑还是执白，点棋盘交点落子。想重走一步就翻转沙漏，想看局势从哪里改变就翻开记谱册。
+
+[![巅峰棋道实机画面，棋手隔桌对弈，棋盘两侧摆着沙漏、棋钟和记谱册](.github/images/zenith-match.webp)](http://39.103.57.85/zenith/)
+
+**Play Gomoku or Renju against the AI in a 3D study.** Click or tap to place a stone. Turn the hourglass to undo a move, or open the scorebook to replay the game. The web edition also offers 15×15 Go.
+
+网页版支持五子棋、连珠禁手和 15 路围棋，可用鼠标或触屏操作。此仓库当前公开的源码和 Android v0.1.0 提供五子棋与连珠规则。第一次打开网页版时，请等棋室资源加载完成。
 
 ## 快速开始
 
