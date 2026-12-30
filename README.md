@@ -1,10 +1,10 @@
 # Zenith Tabletop 3D · 巅峰棋道
 
-**[入座对弈 · Play in browser](http://39.103.57.85/zenith/)**　·　[Android 离线版](https://github.com/SSC-STUDIO/Zenith-Tabletop-3D/releases/tag/android-v0.1.0)　·　[桌案操作](#桌案操作)　·　[本地运行](#快速开始)
+**[入座对弈 · Play in browser](https://39.103.57.85:8443/zenith/)**　·　[Android 离线版](https://github.com/SSC-STUDIO/Zenith-Tabletop-3D/releases/tag/android-v0.1.0)　·　[桌案操作](#桌案操作)　·　[本地运行](#快速开始)
 
 选一只棋罐决定执黑还是执白，点棋盘交点落子。想重走一步就翻转沙漏，想看局势从哪里改变就翻开记谱册。
 
-[![巅峰棋道实机画面，棋手隔桌对弈，棋盘两侧摆着沙漏、棋钟和记谱册](.github/images/zenith-match.webp)](http://39.103.57.85/zenith/)
+[![巅峰棋道实机画面，棋手隔桌对弈，棋盘两侧摆着沙漏、棋钟和记谱册](.github/images/zenith-match.webp)](https://39.103.57.85:8443/zenith/)
 
 **Play Gomoku or Renju against the AI in a 3D study.** Click or tap to place a stone. Turn the hourglass to undo a move, or open the scorebook to replay the game. The web edition also offers 15×15 Go.
 
